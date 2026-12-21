@@ -1,0 +1,33 @@
+{
+ "n": 3706,
+ "name": "Weeks & Weekdays Date Offset Calculator",
+ "function": "adds days across calendar weeks from a fixed start day-of-year: end day-of-year, years crossed, total hours and weeks",
+ "palette": "#34d399",
+ "layout": "split",
+ "port": 37060,
+ "defaults": [
+  15.0,
+  84.0,
+  365.0,
+  24.0
+ ],
+ "result": [
+  99.0,
+  0.0,
+  2016.0,
+  12.0
+ ],
+ "inputs": [
+  "Start day-of-year (fixed demo: 15 = Jan 15)",
+  "Days to add",
+  "Year length (365 or 366)",
+  "Hours per day"
+ ],
+ "outputs": [
+  "End day-of-year",
+  "Year boundaries crossed",
+  "Total hours added",
+  "Weeks added"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"12\" y=\"34\" width=\"96\" height=\"52\" rx=\"8\" fill=\"none\" stroke=\"#34d399\" stroke-width=\"7\"/><path d=\"M26 34 V86 M40 34 V86 M54 34 V86 M68 34 V86 M82 34 V86 M96 34 V86\" stroke=\"#34d399\" stroke-width=\"4\"/><rect x=\"54\" y=\"34\" width=\"14\" height=\"52\" fill=\"#34d399\" opacity=\".85\"/></svg>"
+}
