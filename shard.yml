@@ -1,0 +1,10 @@
+name: ara3706
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Weeks & Weekdays Date Offset Calculator — adds days across calendar weeks from a fixed start day-of-year: end day-of-year, years crossed, total hours and weeks (ARA 3706, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3706:
+    main: src/main.cr
